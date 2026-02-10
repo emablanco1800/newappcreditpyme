@@ -1,0 +1,2 @@
+-- AlterTable
+ALTER TABLE "Signature" ALTER COLUMN "signedAt" SET DEFAULT CURRENT_TIMESTAMP;

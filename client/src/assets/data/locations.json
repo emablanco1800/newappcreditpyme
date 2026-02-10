@@ -1,0 +1,166 @@
+{
+  "provincias": [
+    {
+      "nombre": "Buenos Aires",
+      "ciudades": [
+        "La Plata", "Mar del Plata", "Bahía Blanca", "Quilmes", "Lanús",
+        "Morón", "Lomas de Zamora", "San Isidro", "Tigre", "Pilar",
+        "Merlo", "Moreno", "San Miguel", "Malvinas Argentinas"
+      ]
+    },
+    {
+      "nombre": "Córdoba",
+      "ciudades": [
+        "Córdoba Capital", "Villa María", "Río Cuarto", "San Francisco",
+        "Alta Gracia", "Carlos Paz", "Jesús María", "La Calera",
+        "Río Tercero", "Bell Ville", "Villa Carlos Paz"
+      ]
+    },
+    {
+      "nombre": "Santa Fe",
+      "ciudades": [
+        "Rosario", "Santa Fe Capital", "Rafaela", "Venado Tuerto",
+        "San Lorenzo", "San Justo", "Reconquista", "Gálvez", "Esperanza"
+      ]
+    },
+    {
+      "nombre": "Mendoza",
+      "ciudades": [
+        "Mendoza Capital", "San Rafael", "Godoy Cruz", "Guaymallén",
+        "Las Heras", "Maipú", "Luján de Cuyo", "Tunuyán"
+      ]
+    },
+    {
+      "nombre": "Tucumán",
+      "ciudades": [
+        "San Miguel de Tucumán", "Yerba Buena", "Tafí Viejo",
+        "Concepción", "Monteros", "Aguilares", "Banda del Río Salí"
+      ]
+    },
+    {
+      "nombre": "Salta",
+      "ciudades": [
+        "Salta Capital", "San Ramón de la Nueva Orán", "Tartagal",
+        "Metán", "Rosario de Lerma", "Cerrillos", "Cafayate"
+      ]
+    },
+    {
+      "nombre": "Entre Ríos",
+      "ciudades": [
+        "Paraná", "Concordia", "Gualeguaychú", "Concepción del Uruguay",
+        "Victoria", "Gualeguay", "Diamante"
+      ]
+    },
+    {
+      "nombre": "Misiones",
+      "ciudades": [
+        "Posadas", "Oberá", "Eldorado", "San Vicente", "Puerto Iguazú",
+        "Apóstoles", "Leandro N. Alem"
+      ]
+    },
+    {
+      "nombre": "Corrientes",
+      "ciudades": [
+        "Corrientes Capital", "Goya", "Mercedes", "Curuzú Cuatiá",
+        "Paso de los Libres", "Bella Vista"
+      ]
+    },
+    {
+      "nombre": "Chaco",
+      "ciudades": [
+        "Resistencia", "Barranqueras", "Presidencia Roque Sáenz Peña",
+        "Villa Ángela", "Charata", "General San Martín"
+      ]
+    },
+    {
+      "nombre": "Santiago del Estero",
+      "ciudades": [
+        "Santiago del Estero Capital", "La Banda", "Frías", "Añatuya",
+        "Termas de Río Hondo", "Clodomira"
+      ]
+    },
+    {
+      "nombre": "San Juan",
+      "ciudades": [
+        "San Juan Capital", "Rivadavia", "Santa Lucía", "Pocito",
+        "Chimbas", "Caucete", "Jáchal"
+      ]
+    },
+    {
+      "nombre": "Jujuy",
+      "ciudades": [
+        "San Salvador de Jujuy", "Palpalá", "San Pedro", "Libertador General San Martín",
+        "Perico", "El Carmen"
+      ]
+    },
+    {
+      "nombre": "Río Negro",
+      "ciudades": [
+        "Viedma", "San Carlos de Bariloche", "General Roca", "Cipolletti",
+        "Allen", "Cinco Saltos", "Choele Choel"
+      ]
+    },
+    {
+      "nombre": "Neuquén",
+      "ciudades": [
+        "Neuquén Capital", "Cutral Có", "Plottier", "Zapala",
+        "Centenario", "San Martín de los Andes"
+      ]
+    },
+    {
+      "nombre": "Formosa",
+      "ciudades": [
+        "Formosa Capital", "Clorinda", "Pirané", "El Colorado",
+        "Las Lomitas", "Ingeniero Juárez"
+      ]
+    },
+    {
+      "nombre": "Chubut",
+      "ciudades": [
+        "Rawson", "Comodoro Rivadavia", "Trelew", "Puerto Madryn",
+        "Esquel", "Sarmiento", "Gaiman"
+      ]
+    },
+    {
+      "nombre": "San Luis",
+      "ciudades": [
+        "San Luis Capital", "Villa Mercedes", "Juana Koslay",
+        "La Punta", "Merlo", "Concaran"
+      ]
+    },
+    {
+      "nombre": "Catamarca",
+      "ciudades": [
+        "San Fernando del Valle de Catamarca", "Valle Viejo",
+        "San Isidro", "Recreo", "Andalgalá", "Belén"
+      ]
+    },
+    {
+      "nombre": "La Rioja",
+      "ciudades": [
+        "La Rioja Capital", "Chilecito", "Aimogasta", "Chamical",
+        "Chepes", "Villa Unión"
+      ]
+    },
+    {
+      "nombre": "La Pampa",
+      "ciudades": [
+        "Santa Rosa", "General Pico", "Toay", "Realicó",
+        "Eduardo Castex", "Victorica"
+      ]
+    },
+    {
+      "nombre": "Santa Cruz",
+      "ciudades": [
+        "Río Gallegos", "Caleta Olivia", "Pico Truncado", "Puerto Deseado",
+        "Las Heras", "El Calafate", "Perito Moreno"
+      ]
+    },
+    {
+      "nombre": "Tierra del Fuego",
+      "ciudades": [
+        "Ushuaia", "Río Grande", "Tolhuin"
+      ]
+    }
+  ]
+}

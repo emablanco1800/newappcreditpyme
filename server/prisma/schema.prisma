@@ -1,0 +1,87 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id             String              @id @default(uuid())
+  firstName      String
+  lastName       String
+  mobilePhone    String?
+  email          String              @unique
+  dni            String?             @unique
+  password       String
+  role           Role                @default(PYME)
+  jobTitle       String?
+  companyId      String?
+  createdAt      DateTime            @default(now())
+  updatedAt      DateTime            @updatedAt
+  profilePicture String?
+  businessEmail  String?             @unique
+  address        String?
+  city           String?
+  province       String?
+  applications   CreditApplication[]
+  signatures     Signature[]
+  company        Company?            @relation(fields: [companyId], references: [id])
+}
+
+model Company {
+  id         String   @id @default(uuid())
+  name       String
+  legalName  String
+  taxId      String
+  createdAt  DateTime @default(now())
+  updatedAt  DateTime @updatedAt
+  address    String?
+  city       String?
+  country    String?
+  industry   String?
+  postalCode String?
+  province   String?
+  users      User[]
+}
+
+model CreditApplication {
+  id             String     @id @default(uuid())
+  userId         String
+  creditReport   String?
+  secureAsset    String?
+  proofOfIncome  String?
+  amount         Float?
+  purpose        String?
+  status         Status     @default(PENDING)
+  createdAt      DateTime   @default(now())
+  updatedAt      DateTime   @updatedAt
+  monthlyPayment Float?
+  months         Int?
+  user           User       @relation(fields: [userId], references: [id])
+  signature      Signature?
+}
+
+model Signature {
+  id            String            @id @default(uuid())
+  applicationId String            @unique
+  userId        String
+  signatureData String
+  signedAt      DateTime          @default(now())
+  application   CreditApplication @relation(fields: [applicationId], references: [id])
+  user          User              @relation(fields: [userId], references: [id])
+}
+
+enum Role {
+  PYME
+  ADMIN
+  OPERATOR
+}
+
+enum Status {
+  PENDING
+  IN_REVIEW
+  APPROVED
+  REJECTED
+}

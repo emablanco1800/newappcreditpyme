@@ -1,0 +1,18 @@
+#root {
+  /* max-width: 1200px; */
+  margin: 0 auto;
+ 
+
+}
+
+.logo-img {
+  height: 48px;
+}
+
+.card {
+  padding: 1.5rem;
+}
+
+.read-the-docs {
+  color: var(--color-gris-medio);
+}
